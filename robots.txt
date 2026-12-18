@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /spaceslim-media/
+
+Sitemap: https://akbloodadarsh.github.io/sitemap.xml
